@@ -1,4 +1,0 @@
-#Why
-#Installation
-#Usage
-
